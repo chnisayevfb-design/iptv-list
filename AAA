@@ -74,6 +74,10 @@ http://cdn.iptv11.com/1181/video.m3u8?token=A037185DF0F8F
 #EXTINF:0 tvg-id="ntv-mir" tvg-logo="https://iptvx.one/picons/ntv-mir.png" tvg-rec="14", НТВ-Мир
 #EXTGRP:Россия
 http://cdn.iptv11.com/NTVMIR/video.m3u8?token=A037185DF0F8F
+
+Kopiya
+
+
 #EXTINF:0 tvg-id="pervy" tvg-logo="https://iptvx.one/picons/pervyj.png" tvg-rec="14", Первый канал
 #EXTGRP:Россия
 http://cdn.iptv11.com/Perviy/video.m3u8?token=A037185DF0F8F
