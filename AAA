@@ -5,6 +5,78 @@ https://bit.ly/4B0oPkM
 
 
 
+#EXTINF:0 tvg-id="muravlenko24" tvg-logo="https://epg.iptv11.com/pic/muravlenko24.png" tvg-rec="14", Муравленко 24
+#EXTGRP:Россия региональные
+http://cdn.iptv11.com/3505/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="my-i-gorod" tvg-logo="https://epg.iptv11.com/pic/my-i-gorod.png" tvg-rec="14", Мы и город
+#EXTGRP:Россия региональные
+http://cdn.iptv11.com/3506/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="saxa" tvg-logo="https://epg.iptv11.com/pic/saxa.png" tvg-rec="14", НВК Саха (Якутск)
+#EXTGRP:Россия региональные
+http://cdn.iptv11.com/3507/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="nntv" tvg-logo="https://epg.iptv11.com/pic/nntv.png" tvg-rec="14", ННТВ
+#EXTGRP:Россия региональные
+http://cdn.iptv11.com/3508/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", НТВ (Мурманск)
+#EXTGRP:Россия региональные
+http://cdn.iptv11.com/3509/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", НТК Губерния (Хабаровск)
+#EXTGRP:Россия региональные
+http://cdn.iptv11.com/3510/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="nts-irkutsk" tvg-logo="https://epg.iptv11.com/pic/nts-irkutsk.png" tvg-rec="14", НТС Иркутск
+#EXTGRP:Россия региональные
+http://cdn.iptv11.com/3511/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="nash-dom" tvg-logo="https://epg.iptv11.com/pic/nash-dom.png" tvg-rec="14", Наш дом
+#EXTGRP:Россия региональные
+http://cdn.iptv11.com/3512/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="nashi-goroda" tvg-logo="https://epg.iptv11.com/pic/nashi-goroda.png" tvg-rec="14", Наши города (Когалым)
+#EXTGRP:Россия региональные
+http://cdn.iptv11.com/3513/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="nika-tv" tvg-logo="https://epg.iptv11.com/pic/nika-tv.png" tvg-rec="14", Ника ТВ
+#EXTGRP:Россия региональные
+http://cdn.iptv11.com/3514/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="novgorodskoe-obl-tv" tvg-logo="https://epg.iptv11.com/pic/novgorodskoe-obl-tv.png" tvg-rec="14", Новгородское областное телевидение
+#EXTGRP:Россия региональные
+http://cdn.iptv11.com/3515/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="novoe-vremia" tvg-rec="14", Новое время (Радужный)
+#EXTGRP:Россия региональные
+http://cdn.iptv11.com/3516/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="novy-vek-tambov" tvg-logo="https://epg.iptv11.com/pic/novy-vek-tambov.png" tvg-rec="14", Новый век (Тамбов)
+#EXTGRP:Россия региональные
+http://cdn.iptv11.com/3517/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="ort-planeta-orenburg" tvg-logo="https://epg.iptv11.com/pic/ort-planeta-orenburg.png" tvg-rec="14", ОРТ-Планета (Оренбург)
+#EXTGRP:Россия региональные
+http://cdn.iptv11.com/3518/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="otv-saxalin" tvg-logo="https://epg.iptv11.com/pic/otv-saxalin.png" tvg-rec="14", ОТВ Сахалин
+#EXTGRP:Россия региональные
+http://cdn.iptv11.com/3520/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", ОТР (Оренбург)
+#EXTGRP:Россия региональные
+http://cdn.iptv11.com/3521/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", ОТР (Сыктывкар)
+#EXTGRP:Россия региональные
+http://cdn.iptv11.com/3522/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="oblast45" tvg-rec="14", Область 45 HD (Курган)
+#EXTGRP:Россия региональные
+http://cdn.iptv11.com/3523/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="omsk-tv" tvg-rec="14", Омск ТВ
+#EXTGRP:Россия региональные
+http://cdn.iptv11.com/3524/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="osetia-iryston" tvg-logo="https://epg.iptv11.com/pic/osetia-iryston.png" tvg-rec="14", Осетия-Ирыстон HD
+#EXTGRP:Россия региональные
+http://cdn.iptv11.com/3525/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="panorama-tv-tver" tvg-rec="14", Панорама ТВ Тверь
+#EXTGRP:Россия региональные
+http://cdn.iptv11.com/3526/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="pervy-tulsky" tvg-logo="https://epg.iptv11.com/pic/pervy-tulsky.png" tvg-rec="14", Первый Тульский HD
+#EXTGRP:Россия региональные
+http://cdn.iptv11.com/3527/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="pervy-yaroslavsky" tvg-logo="https://epg.iptv11.com/pic/pervy-yaroslavsky.png" tvg-rec="14", Первый Ярославский HD
+#EXTGRP:Россия региональные
+http://cdn.iptv11.com/3528/video.m3u8?token=A037185DF0F8F
+
+
+
 Rus
 
 
