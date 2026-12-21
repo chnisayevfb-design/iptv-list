@@ -3,80 +3,78 @@
 
 https://bit.ly/4B0oPkM
 
-Rusiya
 
 #EXTINF:0 tvg-id="pervy" tvg-logo="https://iptvx.one/picons/pervyj.png" tvg-rec="14", Первый канал
-#EXTGRP:Россия
+#EXTGRP:No channel
 http://cdn.iptv11.com/Perviy/video.m3u8?token=A037185DF0F8F
 #EXTINF:0 tvg-id="pervy" tvg-logo="https://iptvx.one/picons/pervyj.png" tvg-rec="14", Первый канал HD
-#EXTGRP:Россия
+#EXTGRP:No channel
 http://cdn.iptv11.com/PerviyHD/video.m3u8?token=A037185DF0F8F
 #EXTINF:0 tvg-id="pervy-pl2" tvg-logo="https://iptvx.one/picons/pervy-pl2.png" tvg-rec="14", Первый канал +2
-#EXTGRP:Россия
+#EXTGRP:No channel
 http://cdn.iptv11.com/875/video.m3u8?token=A037185DF0F8F
 #EXTINF:0 tvg-id="pervy-pl4" tvg-logo="https://iptvx.one/picons/pervyj.png" tvg-rec="14", Первый канал +4
-#EXTGRP:Россия
+#EXTGRP:No channel
 http://cdn.iptv11.com/Perviy4/video.m3u8?token=A037185DF0F8F
 #EXTINF:0 tvg-id="pervy-pl6" tvg-logo="https://iptvx.one/picons/pervyj.png" tvg-rec="14", Первый канал +6
-#EXTGRP:Россия
+#EXTGRP:No channel
 http://cdn.iptv11.com/750/video.m3u8?token=A037185DF0F8F
 #EXTINF:0 tvg-id="pervy-pl8" tvg-logo="https://iptvx.one/picons/pervyj.png" tvg-rec="14", Первый канал +8
-#EXTGRP:Россия
+#EXTGRP:No channel
 http://cdn.iptv11.com/1191/video.m3u8?token=A037185DF0F8F
 #EXTINF:0 tvg-id="pervy-pl4" tvg-logo="https://iptvx.one/picons/pervyj.png" tvg-rec="14", Первый канал HD +4
-#EXTGRP:Россия
+#EXTGRP:No channel
 http://cdn.iptv11.com/Perviy4HD/video.m3u8?token=A037185DF0F8F
 #EXTINF:0 tvg-id="pervy-kanal-eu" tvg-logo="https://iptvxcdn.one/pervy-kanal-eu.png" tvg-rec="14", Первый канал Евpопa
-#EXTGRP:Россия
+#EXTGRP:No channel
 http://cdn.iptv11.com/1192/video.m3u8?token=A037185DF0F8F
 #EXTINF:0 tvg-id="rossia1" tvg-logo="https://iptvx.one/picons/rossia-hd.png" tvg-rec="14", Россия 1
-#EXTGRP:Россия
+#EXTGRP:No channel
 http://cdn.iptv11.com/Rossia1/video.m3u8?token=A037185DF0F8F
 #EXTINF:0 tvg-id="rossia1" tvg-logo="https://iptvx.one/picons/rossia-hd.png" tvg-rec="14", Россия 1 HD
-#EXTGRP:Россия
+#EXTGRP:No channel
 http://cdn.iptv11.com/Rossia1HD/video.m3u8?token=A037185DF0F8F
 #EXTINF:0 tvg-id="rossia1-pl2" tvg-logo="https://iptvx.one/picons/rossia1.png" tvg-rec="14", Россия 1 +2
-#EXTGRP:Россия
+#EXTGRP:No channel
 http://cdn.iptv11.com/876/video.m3u8?token=A037185DF0F8F
 #EXTINF:0 tvg-id="rossia1-pl4" tvg-logo="https://iptvx.one/picons/rossia1.png" tvg-rec="14", Россия 1 +4
-#EXTGRP:Россия
+#EXTGRP:No channel
 http://cdn.iptv11.com/Rossia4/video.m3u8?token=A037185DF0F8F
 #EXTINF:0 tvg-id="rossia1-pl6" tvg-logo="https://iptvx.one/picons/rossia1.png" tvg-rec="14", Россия 1 +6
-#EXTGRP:Россия
+#EXTGRP:No channel
 http://cdn.iptv11.com/751/video.m3u8?token=A037185DF0F8F
 #EXTINF:0 tvg-id="rossia1-pl8" tvg-logo="https://iptvx.one/picons/rossia1.png" tvg-rec="14", Россия 1 +8
-#EXTGRP:Россия
+#EXTGRP:No channel
 http://cdn.iptv11.com/1193/video.m3u8?token=A037185DF0F8F
 #EXTINF:0 tvg-id="rossia-24" tvg-logo="https://iptvx.one/picons/rossia24.png" tvg-rec="14", Россия 24
-#EXTGRP:Россия
+#EXTGRP:No channel
 http://cdn.iptv11.com/Rossia24/video.m3u8?token=A037185DF0F8F
 #EXTINF:0 tvg-id="kultura" tvg-logo="https://iptvx.one/picons/rossia-k.png" tvg-rec="14", Россия К
-#EXTGRP:Россия
+#EXTGRP:No channel
 http://cdn.iptv11.com/RossiaK/video.m3u8?token=A037185DF0F8F
 #EXTINF:0 tvg-id="rtr-planeta-eu" tvg-logo="https://iptvx.one/picons/rtr-planeta.png" tvg-rec="14", РТР-Планета
-#EXTGRP:Россия
+#EXTGRP:No channel
 http://cdn.iptv11.com/RTRPlaneta/video.m3u8?token=A037185DF0F8F
 #EXTINF:0 tvg-id="ntv" tvg-logo="https://iptvx.one/picons/ntv-white.png" tvg-rec="14", НТВ
-#EXTGRP:Россия
+#EXTGRP:No channel
 http://cdn.iptv11.com/HTB/video.m3u8?token=A037185DF0F8F
 #EXTINF:0 tvg-id="ntv" tvg-logo="https://iptvx.one/picons/ntv-white.png" tvg-rec="14", НТВ HD
-#EXTGRP:Россия
+#EXTGRP:No channel
 http://cdn.iptv11.com/HTBHD/video.m3u8?token=A037185DF0F8F
 #EXTINF:0 tvg-id="ntv-pl2" tvg-logo="https://iptvx.one/picons/ntv-white.png" tvg-rec="14", НТВ +2
-#EXTGRP:Россия
+#EXTGRP:No channel
 http://cdn.iptv11.com/HTB2/video.m3u8?token=A037185DF0F8F
 #EXTINF:0 tvg-id="ntv-pl4" tvg-logo="https://iptvx.one/picons/ntv-white.png" tvg-rec="14", НТВ +4
-#EXTGRP:Россия
+#EXTGRP:No channel
 http://cdn.iptv11.com/NTV4/video.m3u8?token=A037185DF0F8F
 #EXTINF:0 tvg-id="ntv-pl7" tvg-logo="https://iptvx.one/picons/ntv-white.png" tvg-rec="14", НТВ +7
-#EXTGRP:Россия
+#EXTGRP:No channel
 http://cdn.iptv11.com/1181/video.m3u8?token=A037185DF0F8F
 #EXTINF:0 tvg-id="ntv-mir" tvg-logo="https://iptvx.one/picons/ntv-mir.png" tvg-rec="14", НТВ-Мир
-#EXTGRP:Россия
+#EXTGRP:No channel
 http://cdn.iptv11.com/NTVMIR/video.m3u8?token=A037185DF0F8F
 
-
-Kopiya 
+Rus
 
 
 #EXTINF:0 tvg-id="pervy" tvg-logo="https://iptvx.one/picons/pervyj.png" tvg-rec="14", Первый канал
