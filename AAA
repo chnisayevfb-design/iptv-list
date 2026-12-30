@@ -4,6 +4,813 @@
 https://bit.ly/4B0oPkM
 
 
+Azərbaycan 
+
+
+#EXTINF:0 tvg-id="2551" tvg-logo="http://epg.one/img/2635.png" tvg-rec="14", ARB TV
+#EXTGRP:Азербайджан
+http://cdn.iptv11.com/1448/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="2635" tvg-logo="http://epg.one/img/2551.png" tvg-rec="14", ARB 24
+#EXTGRP:Азербайджан
+http://cdn.iptv11.com/1207/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="2552" tvg-rec="14", ARB Gunes
+#EXTGRP:Азербайджан
+http://cdn.iptv11.com/444/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="2559" tvg-logo="http://epg.one/img/2559.png" tvg-rec="14", ATV AZ
+#EXTGRP:Азербайджан
+http://cdn.iptv11.com/1450/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="aztv" tvg-rec="14", AZ TV
+#EXTGRP:Азербайджан
+http://cdn.iptv11.com/1460/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="9128" tvg-rec="14", ATV Cinema
+#EXTGRP:Азербайджан
+http://cdn.iptv11.com/1462/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="9130" tvg-rec="14", ATV Vivace
+#EXTGRP:Азербайджан
+http://cdn.iptv11.com/14621/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="9144" tvg-rec="14", Baku tv
+#EXTGRP:Азербайджан
+http://cdn.iptv11.com/1456/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", AnewZ
+#EXTGRP:Азербайджан
+http://cdn.iptv11.com/14561/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="2158" tvg-logo="http://epg.one/img/2158.png" tvg-rec="14", CBC HD
+#EXTGRP:Азербайджан
+http://cdn.iptv11.com/1455/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="2158" tvg-logo="https://iptvx.one/picons/iptv2158.png" tvg-rec="14", CBC Sport
+#EXTGRP:Азербайджан
+http://cdn.iptv11.com/1464/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="2435" tvg-logo="http://epg.one/img/2435.png" tvg-rec="14", Dunya TV
+#EXTGRP:Азербайджан
+http://cdn.iptv11.com/429/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="2552" tvg-logo="http://epg.one/img/2552.png" tvg-rec="14", GUNAZ
+#EXTGRP:Азербайджан
+http://cdn.iptv11.com/439/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="ictimai-tv" tvg-logo="https://iptvx.one/picons/ictimai-tv.png" tvg-rec="14", Ictimai TV
+#EXTGRP:Азербайджан
+http://cdn.iptv11.com/1453/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="idman" tvg-logo="https://iptvx.one/picons/idman.png" tvg-rec="14", Idman AZ
+#EXTGRP:Азербайджан
+http://cdn.iptv11.com/443/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", Kepez TV
+#EXTGRP:Азербайджан
+http://cdn.iptv11.com/1457/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", Konul
+#EXTGRP:Азербайджан
+http://cdn.iptv11.com/1465/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", Live TV AZ
+#EXTGRP:Азербайджан
+http://cdn.iptv11.com/1451/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="medeniyyet" tvg-logo="http://epg.one/img/2557.png" tvg-rec="14", Medeniyyet TV
+#EXTGRP:Азербайджан
+http://cdn.iptv11.com/1454/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", MTV AZ
+#EXTGRP:Азербайджан
+http://cdn.iptv11.com/1463/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", EL TV
+#EXTGRP:Азербайджан
+http://cdn.iptv11.com/14632/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", Star TV AZ
+#EXTGRP:Азербайджан
+http://cdn.iptv11.com/14633/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", TMB Azerbaycan
+#EXTGRP:Азербайджан
+http://cdn.iptv11.com/14634/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", AZStar TV HD
+#EXTGRP:Азербайджан
+http://cdn.iptv11.com/14631/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", Topaz 2
+#EXTGRP:Азербайджан
+http://cdn.iptv11.com/1452/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="2553" tvg-logo="http://epg.one/img/2553.png" tvg-rec="14", Space TV
+#EXTGRP:Азербайджан
+http://cdn.iptv11.com/1461/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="xezer" tvg-logo="https://iptvx.one/picons/xezer.png" tvg-rec="14", Xezer
+#EXTGRP:Азербайджан
+http://cdn.iptv11.com/1459/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-logo="https://iptvx.one/picons/7107.png" tvg-rec="14", Real TV
+#EXTGRP:Азербайджан
+http://cdn.iptv11.com/441/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="11945" tvg-rec="14", APA AZ
+#EXTGRP:Азербайджан
+http://cdn.iptv11.com/442/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="9136" tvg-rec="14", KATV1
+#EXTGRP:Азербайджан
+http://cdn.iptv11.com/1458/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", Kanal S AZ
+#EXTGRP:Азербайджан
+http://cdn.iptv11.com/1204/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", Naxcivan AZ
+#EXTGRP:Азербайджан
+http://cdn.iptv11.com/1205/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", Ayaz TV AZ
+#EXTGRP:Азербайджан
+http://cdn.iptv11.com/1206/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="11429" tvg-rec="14", Sport TV AZ
+#EXTGRP:Азербайджан
+http://cdn.iptv11.com/775/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", Sport TV 2 AZ
+#EXTGRP:Азербайджан
+http://cdn.iptv11.com/287/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", AZERBAIJAN MUSIC
+#EXTGRP:Азербайджан
+http://cdn.iptv11.com/4679/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", KONUL TV MUSIC
+#EXTGRP:Азербайджан
+http://cdn.iptv11.com/4680/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="9131" tvg-rec="14", Show Plus
+#EXTGRP:Азербайджан
+http://cdn.iptv11.com/1208/video.m3u8?token=A037185DF0F8F
+
+
+Türkiyə 
+
+
+#EXTINF:0  tvg-rec="14", Haber 61 TV
+#EXTGRP:Турция
+http://cdn.iptv11.com/1342/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="TRTKurdi.tr" tvg-rec="14", TRT KURDI
+#EXTGRP:Турция
+http://cdn.iptv11.com/1343/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="UlkeTV.tr" tvg-rec="14", ULKE TV
+#EXTGRP:Турция
+http://cdn.iptv11.com/1345/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="3890" tvg-logo="http://epg.one/img/3890.png" tvg-rec="14", GS TV Galatasaray
+#EXTGRP:Турция
+http://cdn.iptv11.com/1346/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="3884" tvg-logo="http://epg.one/img/3884.png" tvg-rec="14", Sports TV
+#EXTGRP:Турция
+http://cdn.iptv11.com/1347/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", beIN MOVIES ACTION  HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/1348/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="3964" tvg-logo="http://epg.one/img/3964.png" tvg-rec="14", 360 HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/1349/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="a-spor-tr" tvg-logo="https://iptvx.one/picons/a-spor-tr.png" tvg-rec="14", A Spor HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/1350/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="3961" tvg-logo="http://epg.one/img/3961.png" tvg-rec="14", A2 TV Turkey HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/1351/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="2600" tvg-logo="http://epg.one/img/2600.png" tvg-rec="14", ATV HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/1352/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="3909" tvg-logo="http://epg.one/img/3909.png" tvg-rec="14", BBC Earth HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/1353/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="6531" tvg-logo="http://epg.one/img/6531.png" tvg-rec="14", beIN IZ HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/1356/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="3081" tvg-logo="http://epg.one/img/3081.png" tvg-rec="14", beIN MOVIES ACTION 2 HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/1357/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", beIN MOVIES Comedy HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/1358/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="3934" tvg-rec="14", beIN MOVIES PREMIERE 2 HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/1360/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="3935" tvg-rec="14", beIN MOVIES PREMIERE HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/1361/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", beIN MOVIES STARS HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/1362/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", beIN MOVIES TURK HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/1363/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", beIN SERIES 1
+#EXTGRP:Турция
+http://cdn.iptv11.com/1355/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="3082" tvg-logo="http://epg.one/img/3082.png" tvg-rec="14", beIN SERIES 2
+#EXTGRP:Турция
+http://cdn.iptv11.com/1364/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", beiN SERIES 3
+#EXTGRP:Турция
+http://cdn.iptv11.com/1365/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", beIN SERIES 4
+#EXTGRP:Турция
+http://cdn.iptv11.com/1368/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", BLOOMBERGHT HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/1366/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="2606" tvg-logo="http://epg.one/img/2606.png" tvg-rec="14", CNN TURK HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/1367/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", DISCOVERY CHANNEL TURK  HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/1369/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", ID
+#EXTGRP:Турция
+http://cdn.iptv11.com/1370/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="3897" tvg-logo="http://epg.one/img/3897.png" tvg-rec="14", Disney JR.HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/1371/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", DIZISMART MAX HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/1372/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="dmax-tr" tvg-logo="https://iptvx.one/picons/dmax-tr.png" tvg-rec="14", DMAX HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/1373/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", DREAM TURK
+#EXTGRP:Турция
+http://cdn.iptv11.com/1375/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", FB TV HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/1376/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", FilmBox HD TR
+#EXTGRP:Турция
+http://cdn.iptv11.com/1378/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-logo="https://epg.it999.ru/img/3092.png" tvg-rec="14", FOX HD  Turkiye
+#EXTGRP:Турция
+http://cdn.iptv11.com/1379/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="2589" tvg-logo="http://epg.one/img/2589.png" tvg-rec="14", HABERTURK HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/1380/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="3956" tvg-logo="http://epg.one/img/3956.png" tvg-rec="14", KANAL 7 HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/1381/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="2605" tvg-logo="http://epg.one/img/2605.png" tvg-rec="14", KANAL D HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/1382/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="2605" tvg-logo="http://epg.one/img/2605.png" tvg-rec="14", Kral Pop
+#EXTGRP:Турция
+http://cdn.iptv11.com/13821/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", minika COCUK
+#EXTGRP:Турция
+http://cdn.iptv11.com/1383/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="2591" tvg-logo="http://epg.one/img/2591.png" tvg-rec="14", minikaGO
+#EXTGRP:Турция
+http://cdn.iptv11.com/1384/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", MOVIE SMART TURK HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/1385/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="3894" tvg-logo="http://epg.one/img/3894.png" tvg-rec="14", NBA TV HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/1386/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="ntv-hd-tr" tvg-logo="https://iptvx.one/picons/ntv-hd-tr.png" tvg-rec="14", NTV HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/1387/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="6523" tvg-logo="http://epg.one/img/6523.png" tvg-rec="14", S SPORT HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/1388/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="6524" tvg-logo="http://epg.one/img/6524.png" tvg-rec="14", S SPORT2 HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/1389/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="3942" tvg-logo="http://epg.one/img/3942.png" tvg-rec="14", SHOW HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/1390/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", SHOW MAX HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/1391/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", SINEMA 1001 HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/1392/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", SINEMA 1002 HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/1393/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", SİNEMA AİLE 2 HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/1394/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="3864" tvg-logo="http://epg.one/img/3864.png" tvg-rec="14", SİNEMA AİLE HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/1395/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", SİNEMA AKSİYON 2 HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/1396/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", SINEMA KOMEDI 2 HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/1397/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", SİNEMA KOMEDİ HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/1398/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="7233" tvg-logo="http://epg.one/img/7233.png" tvg-rec="14", SPORSMART HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/1399/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="star-tv-hd-tr" tvg-logo="https://iptvx.one/picons/star-tv-hd-tr.png" tvg-rec="14", Star TV HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/1400/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="teve2hd" tvg-logo="https://iptvx.one/picons/teve2hd.png" tvg-rec="14", Teve2 HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/1401/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="3967" tvg-logo="http://epg.one/img/3967.png" tvg-rec="14", TLC HD Tur
+#EXTGRP:Турция
+http://cdn.iptv11.com/1402/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="3907" tvg-logo="http://epg.one/img/3907.png" tvg-rec="14", TRT BELGESEL HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/1403/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="3896" tvg-logo="http://epg.one/img/3896.png" tvg-rec="14", TRT COCUK HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/1404/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="3974" tvg-logo="http://epg.one/img/3974.png" tvg-rec="14", TRT HABER HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/1405/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="3924" tvg-logo="http://epg.one/img/3924.png" tvg-rec="14", TRT Muzik HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/1406/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="6525" tvg-logo="http://epg.one/img/6525.png" tvg-rec="14", TRT SPOR HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/1407/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="2951" tvg-logo="http://epg.one/img/2951.png" tvg-rec="14", TRT Turk HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/1408/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="TRT.World.tr" tvg-logo="https://iptvx.one/picons/TRT.World.tr.png" tvg-rec="14", TRT WORLD HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/1409/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", TRT1 HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/1410/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", TV 100 HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/1411/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", TV 4 HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/1412/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", TV24 HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/1413/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="tv8-lt" tvg-logo="https://iptvx.one/picons/tv8-lt.png" tvg-rec="14", TV8 HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/1414/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="bein-sport-1" tvg-logo="https://iptvx.one/picons/bein-sport-1.png" tvg-rec="14", BeIN Sports 1 HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/1415/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="bein-sport-1" tvg-logo="https://iptvx.one/picons/bein-sport-1.png" tvg-rec="14", BeIN Sports 1 HD D1
+#EXTGRP:Турция
+http://cdn.iptv11.com/1415111/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="bein-sport-1" tvg-logo="https://iptvx.one/picons/bein-sport-1.png" tvg-rec="14", BeIN Sports 1 HD D2
+#EXTGRP:Турция
+http://cdn.iptv11.com/5035/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="bein-sport-2" tvg-logo="https://iptvx.one/picons/bein-sport-2.png" tvg-rec="14", BeIN Sports 2 HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/1416/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="bein-sport-3" tvg-logo="https://iptvx.one/picons/bein-sport-3.png" tvg-rec="14", BeIN Sports 3 HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/1417/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="bein-sport-4" tvg-logo="https://iptvx.one/picons/bein-sport-4.png" tvg-rec="14", Bein Sports 4 HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/1426/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="2618" tvg-logo="http://epg.one/img/2618.png" tvg-rec="14", Bein Sports Haber HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/1425/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", Bein Spotrs MAX 1 HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/1427/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", Bein Spotrs MAX 2 HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/1428/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="2614" tvg-logo="http://epg.one/img/2614.png" tvg-rec="14", TV8.5 HD TR
+#EXTGRP:Турция
+http://cdn.iptv11.com/1419/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="beyaz-tv-tr" tvg-logo="https://iptvx.one/picons/beyaz-tv-tr.png" tvg-rec="14", Beyaz TV HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/1421/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="3811" tvg-logo="http://epg.one/img/3811.png" tvg-rec="14", Bein Box Office 1 HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/1422/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="3812" tvg-logo="http://epg.one/img/3812.png" tvg-rec="14", Bein Box Office 2 HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/1423/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="3810" tvg-logo="http://epg.one/img/3810.png" tvg-rec="14", Bein Box Office 3 HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/1424/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", Discovery ID
+#EXTGRP:Турция
+http://cdn.iptv11.com/1429/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="3861" tvg-logo="http://epg.one/img/3861.png" tvg-rec="14", FOX Crime HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/1430/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="3863" tvg-logo="http://epg.one/img/3863.png" tvg-rec="14", FX HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/1431/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="3980" tvg-logo="http://epg.one/img/3980.png" tvg-rec="14", Global Haber HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/1432/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", Film Screen
+#EXTGRP:Турция
+http://cdn.iptv11.com/1434/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", GUNEYDOGU
+#EXTGRP:Турция
+http://cdn.iptv11.com/1435/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", Nat Geo Wild HD TR
+#EXTGRP:Турция
+http://cdn.iptv11.com/1436/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="2592" tvg-logo="http://epg.one/img/2592.png" tvg-rec="14", NR1 Turk HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/1437/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="5094" tvg-logo="http://epg.one/img/5094.png" tvg-rec="14", Power Turk HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/1438/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", SİNEMA AKSİYON HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/1439/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", Sinema Yerli
+#EXTGRP:Турция
+http://cdn.iptv11.com/1440/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", Sinema Yerli 2
+#EXTGRP:Турция
+http://cdn.iptv11.com/1441/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", National Geographic HD TR
+#EXTGRP:Турция
+http://cdn.iptv11.com/1442/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="2744" tvg-logo="http://epg.one/img/2744.png" tvg-rec="14", TRT 4K UHD
+#EXTGRP:Турция
+http://cdn.iptv11.com/1443/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="6527" tvg-logo="http://epg.one/img/6527.png" tvg-rec="14", Tivibuspor 1 HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/1444/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="6528" tvg-logo="http://epg.one/img/6528.png" tvg-rec="14", Tivibuspor 2 HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/1445/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="6529" tvg-logo="http://epg.one/img/6529.png" tvg-rec="14", Tivibuspor 3 HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/1446/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="trt-avaz" tvg-logo="https://iptvx.one/picons/trt-avaz.png" tvg-rec="14", TRT Avaz
+#EXTGRP:Турция
+http://cdn.iptv11.com/2429/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", ERi-TV
+#EXTGRP:Турция
+http://cdn.iptv11.com/2433/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="2615" tvg-logo="http://epg.one/img/2615.png" tvg-rec="14", 24 TV Canli Yayini
+#EXTGRP:Турция
+http://cdn.iptv11.com/2434/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="3939" tvg-logo="http://epg.one/img/3939.png" tvg-rec="14", TRT 2
+#EXTGRP:Турция
+http://cdn.iptv11.com/2826/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="3970" tvg-logo="http://epg.one/img/3970.png" tvg-rec="14", TRT Eba Ilkokul
+#EXTGRP:Турция
+http://cdn.iptv11.com/2827/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="3973" tvg-logo="http://epg.one/img/3973.png" tvg-rec="14", TRT Eba Ortaokul
+#EXTGRP:Турция
+http://cdn.iptv11.com/2828/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="3972" tvg-logo="http://epg.one/img/3972.png" tvg-rec="14", TRT Eba Lise
+#EXTGRP:Турция
+http://cdn.iptv11.com/2829/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="TRT.Arabi.tr" tvg-logo="https://iptvx.one/picons/TRT.Arabi.tr.png" tvg-rec="14", TRT Arabi
+#EXTGRP:Турция
+http://cdn.iptv11.com/2830/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", EkoTürk
+#EXTGRP:Турция
+http://cdn.iptv11.com/2831/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="Halk.TV.tr" tvg-logo="https://iptvx.one/picons/Halk.TV.tr.png" tvg-rec="14", Halk TV
+#EXTGRP:Турция
+http://cdn.iptv11.com/2832/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="a-haber-tr" tvg-logo="https://iptvx.one/picons/a-haber-tr.png" tvg-rec="14", A HABER HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/3899/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="a-news-tr" tvg-logo="https://iptvx.one/picons/a-news-tr.png" tvg-rec="14", A NEWS HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/3900/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="a-para-tr" tvg-logo="https://iptvx.one/picons/a-para-tr.png" tvg-rec="14", A PARA HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/3901/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", AGRO TV HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/3902/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", AKIT TV HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/3903/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", AKSU TV HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/3904/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", BABY TV TR
+#EXTGRP:Турция
+http://cdn.iptv11.com/3908/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", BENGUTURK
+#EXTGRP:Турция
+http://cdn.iptv11.com/3910/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", BRT 1 HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/3913/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", BRT 2 HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/3914/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", BRTV  HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/3916/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", MERCAN TV HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/3918/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="197540" tvg-logo="https://iptvx.one/picons/682.png?v1743759164" tvg-rec="14", Cartoonito
+#EXTGRP:Турция
+http://cdn.iptv11.com/3920/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", CAY TV HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/3921/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", CIFTCI TV HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/3924/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", CINE 1 HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/3925/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", DIYANET TV HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/3927/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", DocuScreen HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/3928/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", DOST HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/3929/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", EDESSA TV HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/3930/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="EdgeSport.il" tvg-logo="https://iptvx.one/picons/10473.png" tvg-rec="14", EDGE Sport
+#EXTGRP:Турция
+http://cdn.iptv11.com/3931/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", EKOTURK HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/3932/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", ES TV HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/3933/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", EURO D HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/3934/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", CNBC-E
+#EXTGRP:Турция
+http://cdn.iptv11.com/4273/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", EKOL TV HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/4274/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", GENC TV
+#EXTGRP:Турция
+http://cdn.iptv11.com/4275/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", GOZDE TV
+#EXTGRP:Турция
+http://cdn.iptv11.com/4276/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", GZT HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/4277/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", HT SPOR
+#EXTGRP:Турция
+http://cdn.iptv11.com/4278/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", KANAL 3 HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/4279/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", KIBRIS TV HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/4280/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", SZC
+#EXTGRP:Турция
+http://cdn.iptv11.com/4281/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", TEK RUMELI TV
+#EXTGRP:Турция
+http://cdn.iptv11.com/4282/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", SİNEMA 2
+#EXTGRP:Турция
+http://cdn.iptv11.com/4284/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", SİNEMA TV
+#EXTGRP:Турция
+http://cdn.iptv11.com/4285/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", TİVİBU SPOR HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/4286/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", TİVİBU TANITIM HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/4287/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", TRT 3-SPOR
+#EXTGRP:Турция
+http://cdn.iptv11.com/4288/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", TRT SPOR YILDIZ
+#EXTGRP:Турция
+http://cdn.iptv11.com/4289/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", VAV TV
+#EXTGRP:Турция
+http://cdn.iptv11.com/4290/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", D anadolu
+#EXTGRP:Турция
+http://cdn.iptv11.com/4291/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", EKİNTÜRK TV 
+#EXTGRP:Турция
+http://cdn.iptv11.com/4292/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", RUMELİ TV
+#EXTGRP:Турция
+http://cdn.iptv11.com/4293/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", SERHAT TV
+#EXTGRP:Турция
+http://cdn.iptv11.com/4294/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", TELE 1 HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/4295/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", TV 8 INT
+#EXTGRP:Турция
+http://cdn.iptv11.com/4296/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", DİZİ PREMIUM
+#EXTGRP:Турция
+http://cdn.iptv11.com/4297/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", FASHION TV TR
+#EXTGRP:Турция
+http://cdn.iptv11.com/4298/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="viasat-history" tvg-logo="https://iptvx.one/picons/viasat-history.png" tvg-rec="14", VIASAT HISTORY
+#EXTGRP:Турция
+http://cdn.iptv11.com/4299/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", KANAL 12
+#EXTGRP:Турция
+http://cdn.iptv11.com/4300/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", KANAL 15
+#EXTGRP:Турция
+http://cdn.iptv11.com/4301/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", KANAL 23
+#EXTGRP:Турция
+http://cdn.iptv11.com/4302/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", KANAL 26
+#EXTGRP:Турция
+http://cdn.iptv11.com/4303/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", KANAL 58
+#EXTGRP:Турция
+http://cdn.iptv11.com/4304/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", KANAL FIRAT
+#EXTGRP:Турция
+http://cdn.iptv11.com/4305/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", KANAL V
+#EXTGRP:Турция
+http://cdn.iptv11.com/4306/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", MALATYA VUSLAT TV
+#EXTGRP:Турция
+http://cdn.iptv11.com/4307/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", MK TV
+#EXTGRP:Турция
+http://cdn.iptv11.com/4308/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", SAT7TURK
+#EXTGRP:Турция
+http://cdn.iptv11.com/4309/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", SUN RTV
+#EXTGRP:Турция
+http://cdn.iptv11.com/4310/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", TEMPO TV
+#EXTGRP:Турция
+http://cdn.iptv11.com/4311/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", TRAKYA TURK
+#EXTGRP:Турция
+http://cdn.iptv11.com/4312/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", TV 41
+#EXTGRP:Турция
+http://cdn.iptv11.com/4313/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", TV A
+#EXTGRP:Турция
+http://cdn.iptv11.com/4314/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", Tivi6
+#EXTGRP:Турция
+http://cdn.iptv11.com/4315/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", íKRA  TV
+#EXTGRP:Турция
+http://cdn.iptv11.com/4316/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", ANADOLUM
+#EXTGRP:Турция
+http://cdn.iptv11.com/4317/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", FLASH HABER HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/4318/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", FM TV
+#EXTGRP:Турция
+http://cdn.iptv11.com/4319/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", GRT TV
+#EXTGRP:Турция
+http://cdn.iptv11.com/4320/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", GUNEYDOGU TV
+#EXTGRP:Турция
+http://cdn.iptv11.com/4321/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", HRT TV
+#EXTGRP:Турция
+http://cdn.iptv11.com/4322/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", K KARDELEN TV
+#EXTGRP:Турция
+http://cdn.iptv11.com/4323/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", KADIRGA TV
+#EXTGRP:Турция
+http://cdn.iptv11.com/4324/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", KANAL 7 AVRUPA HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/4325/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", KANAL URFA
+#EXTGRP:Турция
+http://cdn.iptv11.com/4326/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", KOZA TV
+#EXTGRP:Турция
+http://cdn.iptv11.com/4327/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", LALEGUL TV
+#EXTGRP:Турция
+http://cdn.iptv11.com/4328/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", LINE TV
+#EXTGRP:Турция
+http://cdn.iptv11.com/4329/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", MELTEM TV
+#EXTGRP:Турция
+http://cdn.iptv11.com/4330/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", REHBER TV
+#EXTGRP:Турция
+http://cdn.iptv11.com/4331/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", TH TURKHABER
+#EXTGRP:Турция
+http://cdn.iptv11.com/4332/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", ULUSAL 1 TV
+#EXTGRP:Турция
+http://cdn.iptv11.com/4333/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", ZAROK TV
+#EXTGRP:Турция
+http://cdn.iptv11.com/4334/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", DRT DENIZLI TV
+#EXTGRP:Турция
+http://cdn.iptv11.com/4335/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", KANAL 33
+#EXTGRP:Турция
+http://cdn.iptv11.com/4336/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", KANAL AVRUPA
+#EXTGRP:Турция
+http://cdn.iptv11.com/4337/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", KUDUS TV
+#EXTGRP:Турция
+http://cdn.iptv11.com/4338/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", LUYS TV
+#EXTGRP:Турция
+http://cdn.iptv11.com/4339/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", ON4 TV
+#EXTGRP:Турция
+http://cdn.iptv11.com/4340/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", TURKSAT TANITIM HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/4341/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", TV5
+#EXTGRP:Турция
+http://cdn.iptv11.com/4342/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", BIR TV
+#EXTGRP:Турция
+http://cdn.iptv11.com/4343/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", EGEMAX TV
+#EXTGRP:Турция
+http://cdn.iptv11.com/4344/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", KANAL 32
+#EXTGRP:Турция
+http://cdn.iptv11.com/4346/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", KON TV 
+#EXTGRP:Турция
+http://cdn.iptv11.com/4347/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", KOY TV
+#EXTGRP:Турция
+http://cdn.iptv11.com/4348/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", ORDU ALTAS TV
+#EXTGRP:Турция
+http://cdn.iptv11.com/4349/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", TGRT HABER HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/4350/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", TMB TV
+#EXTGRP:Турция
+http://cdn.iptv11.com/4351/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", TV 1
+#EXTGRP:Турция
+http://cdn.iptv11.com/4352/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", TV 52
+#EXTGRP:Турция
+http://cdn.iptv11.com/4353/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", TV DEN
+#EXTGRP:Турция
+http://cdn.iptv11.com/4354/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", TV KAYSERI
+#EXTGRP:Турция
+http://cdn.iptv11.com/4355/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", TV264
+#EXTGRP:Турция
+http://cdn.iptv11.com/4356/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", TV42
+#EXTGRP:Турция
+http://cdn.iptv11.com/4357/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", EUROSPORT 1 TR
+#EXTGRP:Турция
+http://cdn.iptv11.com/4358/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", EUROSPORT 2 TR
+#EXTGRP:Турция
+http://cdn.iptv11.com/4359/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="love-nature-4k" tvg-logo="https://iptvx.one/picons/6895.png?v1743764733" tvg-rec="14", LOVE NATURE
+#EXTGRP:Турция
+http://cdn.iptv11.com/4360/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", LİDER HABER HD
+#EXTGRP:Турция
+http://cdn.iptv11.com/4361/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", NBA TV TR
+#EXTGRP:Турция
+http://cdn.iptv11.com/4362/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", SPORSMART 2
+#EXTGRP:Турция
+http://cdn.iptv11.com/4363/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", T.A.Y TV
+#EXTGRP:Турция
+http://cdn.iptv11.com/4364/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", YENİ KOCAELİ TV
+#EXTGRP:Турция
+http://cdn.iptv11.com/4365/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", ÇOCUKSMART
+#EXTGRP:Турция
+http://cdn.iptv11.com/4366/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="fox-hd-tr" tvg-logo="https://iptvx.one/picons/fox-hd-tr.png" tvg-rec="14", Now TR
+#EXTGRP:Турция
+http://cdn.iptv11.com/4423/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", Yaban TV
+#EXTGRP:Турция
+http://cdn.iptv11.com/4438/video.m3u8?token=A037185DF0F8F
+
 
 Rus
 
@@ -7391,807 +8198,6 @@ http://cdn.iptv11.com/4593/video.m3u8?token=A037185DF0F8F
 http://cdn.iptv11.com/5077/video.m3u8?token=A037185DF0F8F
 
 
-Azərbaycan 
-
-
-#EXTINF:0 tvg-id="2551" tvg-logo="http://epg.one/img/2635.png" tvg-rec="14", ARB TV
-#EXTGRP:Азербайджан
-http://cdn.iptv11.com/1448/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="2635" tvg-logo="http://epg.one/img/2551.png" tvg-rec="14", ARB 24
-#EXTGRP:Азербайджан
-http://cdn.iptv11.com/1207/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="2552" tvg-rec="14", ARB Gunes
-#EXTGRP:Азербайджан
-http://cdn.iptv11.com/444/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="2559" tvg-logo="http://epg.one/img/2559.png" tvg-rec="14", ATV AZ
-#EXTGRP:Азербайджан
-http://cdn.iptv11.com/1450/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="aztv" tvg-rec="14", AZ TV
-#EXTGRP:Азербайджан
-http://cdn.iptv11.com/1460/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="9128" tvg-rec="14", ATV Cinema
-#EXTGRP:Азербайджан
-http://cdn.iptv11.com/1462/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="9130" tvg-rec="14", ATV Vivace
-#EXTGRP:Азербайджан
-http://cdn.iptv11.com/14621/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="9144" tvg-rec="14", Baku tv
-#EXTGRP:Азербайджан
-http://cdn.iptv11.com/1456/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", AnewZ
-#EXTGRP:Азербайджан
-http://cdn.iptv11.com/14561/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="2158" tvg-logo="http://epg.one/img/2158.png" tvg-rec="14", CBC HD
-#EXTGRP:Азербайджан
-http://cdn.iptv11.com/1455/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="2158" tvg-logo="https://iptvx.one/picons/iptv2158.png" tvg-rec="14", CBC Sport
-#EXTGRP:Азербайджан
-http://cdn.iptv11.com/1464/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="2435" tvg-logo="http://epg.one/img/2435.png" tvg-rec="14", Dunya TV
-#EXTGRP:Азербайджан
-http://cdn.iptv11.com/429/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="2552" tvg-logo="http://epg.one/img/2552.png" tvg-rec="14", GUNAZ
-#EXTGRP:Азербайджан
-http://cdn.iptv11.com/439/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="ictimai-tv" tvg-logo="https://iptvx.one/picons/ictimai-tv.png" tvg-rec="14", Ictimai TV
-#EXTGRP:Азербайджан
-http://cdn.iptv11.com/1453/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="idman" tvg-logo="https://iptvx.one/picons/idman.png" tvg-rec="14", Idman AZ
-#EXTGRP:Азербайджан
-http://cdn.iptv11.com/443/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", Kepez TV
-#EXTGRP:Азербайджан
-http://cdn.iptv11.com/1457/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", Konul
-#EXTGRP:Азербайджан
-http://cdn.iptv11.com/1465/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", Live TV AZ
-#EXTGRP:Азербайджан
-http://cdn.iptv11.com/1451/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="medeniyyet" tvg-logo="http://epg.one/img/2557.png" tvg-rec="14", Medeniyyet TV
-#EXTGRP:Азербайджан
-http://cdn.iptv11.com/1454/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", MTV AZ
-#EXTGRP:Азербайджан
-http://cdn.iptv11.com/1463/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", EL TV
-#EXTGRP:Азербайджан
-http://cdn.iptv11.com/14632/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", Star TV AZ
-#EXTGRP:Азербайджан
-http://cdn.iptv11.com/14633/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", TMB Azerbaycan
-#EXTGRP:Азербайджан
-http://cdn.iptv11.com/14634/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", AZStar TV HD
-#EXTGRP:Азербайджан
-http://cdn.iptv11.com/14631/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", Topaz 2
-#EXTGRP:Азербайджан
-http://cdn.iptv11.com/1452/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="2553" tvg-logo="http://epg.one/img/2553.png" tvg-rec="14", Space TV
-#EXTGRP:Азербайджан
-http://cdn.iptv11.com/1461/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="xezer" tvg-logo="https://iptvx.one/picons/xezer.png" tvg-rec="14", Xezer
-#EXTGRP:Азербайджан
-http://cdn.iptv11.com/1459/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-logo="https://iptvx.one/picons/7107.png" tvg-rec="14", Real TV
-#EXTGRP:Азербайджан
-http://cdn.iptv11.com/441/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="11945" tvg-rec="14", APA AZ
-#EXTGRP:Азербайджан
-http://cdn.iptv11.com/442/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="9136" tvg-rec="14", KATV1
-#EXTGRP:Азербайджан
-http://cdn.iptv11.com/1458/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", Kanal S AZ
-#EXTGRP:Азербайджан
-http://cdn.iptv11.com/1204/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", Naxcivan AZ
-#EXTGRP:Азербайджан
-http://cdn.iptv11.com/1205/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", Ayaz TV AZ
-#EXTGRP:Азербайджан
-http://cdn.iptv11.com/1206/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="11429" tvg-rec="14", Sport TV AZ
-#EXTGRP:Азербайджан
-http://cdn.iptv11.com/775/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", Sport TV 2 AZ
-#EXTGRP:Азербайджан
-http://cdn.iptv11.com/287/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", AZERBAIJAN MUSIC
-#EXTGRP:Азербайджан
-http://cdn.iptv11.com/4679/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", KONUL TV MUSIC
-#EXTGRP:Азербайджан
-http://cdn.iptv11.com/4680/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="9131" tvg-rec="14", Show Plus
-#EXTGRP:Азербайджан
-http://cdn.iptv11.com/1208/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", Haber 61 TV
-#EXTGRP:Турция
-http://cdn.iptv11.com/1342/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="TRTKurdi.tr" tvg-rec="14", TRT KURDI
-#EXTGRP:Турция
-http://cdn.iptv11.com/1343/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="UlkeTV.tr" tvg-rec="14", ULKE TV
-#EXTGRP:Турция
-http://cdn.iptv11.com/1345/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="3890" tvg-logo="http://epg.one/img/3890.png" tvg-rec="14", GS TV Galatasaray
-#EXTGRP:Турция
-http://cdn.iptv11.com/1346/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="3884" tvg-logo="http://epg.one/img/3884.png" tvg-rec="14", Sports TV
-#EXTGRP:Турция
-http://cdn.iptv11.com/1347/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", beIN MOVIES ACTION  HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/1348/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="3964" tvg-logo="http://epg.one/img/3964.png" tvg-rec="14", 360 HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/1349/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="a-spor-tr" tvg-logo="https://iptvx.one/picons/a-spor-tr.png" tvg-rec="14", A Spor HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/1350/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="3961" tvg-logo="http://epg.one/img/3961.png" tvg-rec="14", A2 TV Turkey HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/1351/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="2600" tvg-logo="http://epg.one/img/2600.png" tvg-rec="14", ATV HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/1352/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="3909" tvg-logo="http://epg.one/img/3909.png" tvg-rec="14", BBC Earth HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/1353/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="6531" tvg-logo="http://epg.one/img/6531.png" tvg-rec="14", beIN IZ HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/1356/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="3081" tvg-logo="http://epg.one/img/3081.png" tvg-rec="14", beIN MOVIES ACTION 2 HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/1357/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", beIN MOVIES Comedy HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/1358/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="3934" tvg-rec="14", beIN MOVIES PREMIERE 2 HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/1360/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="3935" tvg-rec="14", beIN MOVIES PREMIERE HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/1361/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", beIN MOVIES STARS HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/1362/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", beIN MOVIES TURK HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/1363/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", beIN SERIES 1
-#EXTGRP:Турция
-http://cdn.iptv11.com/1355/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="3082" tvg-logo="http://epg.one/img/3082.png" tvg-rec="14", beIN SERIES 2
-#EXTGRP:Турция
-http://cdn.iptv11.com/1364/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", beiN SERIES 3
-#EXTGRP:Турция
-http://cdn.iptv11.com/1365/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", beIN SERIES 4
-#EXTGRP:Турция
-http://cdn.iptv11.com/1368/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", BLOOMBERGHT HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/1366/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="2606" tvg-logo="http://epg.one/img/2606.png" tvg-rec="14", CNN TURK HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/1367/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", DISCOVERY CHANNEL TURK  HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/1369/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", ID
-#EXTGRP:Турция
-http://cdn.iptv11.com/1370/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="3897" tvg-logo="http://epg.one/img/3897.png" tvg-rec="14", Disney JR.HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/1371/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", DIZISMART MAX HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/1372/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="dmax-tr" tvg-logo="https://iptvx.one/picons/dmax-tr.png" tvg-rec="14", DMAX HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/1373/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", DREAM TURK
-#EXTGRP:Турция
-http://cdn.iptv11.com/1375/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", FB TV HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/1376/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", FilmBox HD TR
-#EXTGRP:Турция
-http://cdn.iptv11.com/1378/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-logo="https://epg.it999.ru/img/3092.png" tvg-rec="14", FOX HD  Turkiye
-#EXTGRP:Турция
-http://cdn.iptv11.com/1379/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="2589" tvg-logo="http://epg.one/img/2589.png" tvg-rec="14", HABERTURK HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/1380/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="3956" tvg-logo="http://epg.one/img/3956.png" tvg-rec="14", KANAL 7 HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/1381/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="2605" tvg-logo="http://epg.one/img/2605.png" tvg-rec="14", KANAL D HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/1382/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="2605" tvg-logo="http://epg.one/img/2605.png" tvg-rec="14", Kral Pop
-#EXTGRP:Турция
-http://cdn.iptv11.com/13821/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", minika COCUK
-#EXTGRP:Турция
-http://cdn.iptv11.com/1383/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="2591" tvg-logo="http://epg.one/img/2591.png" tvg-rec="14", minikaGO
-#EXTGRP:Турция
-http://cdn.iptv11.com/1384/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", MOVIE SMART TURK HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/1385/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="3894" tvg-logo="http://epg.one/img/3894.png" tvg-rec="14", NBA TV HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/1386/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="ntv-hd-tr" tvg-logo="https://iptvx.one/picons/ntv-hd-tr.png" tvg-rec="14", NTV HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/1387/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="6523" tvg-logo="http://epg.one/img/6523.png" tvg-rec="14", S SPORT HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/1388/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="6524" tvg-logo="http://epg.one/img/6524.png" tvg-rec="14", S SPORT2 HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/1389/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="3942" tvg-logo="http://epg.one/img/3942.png" tvg-rec="14", SHOW HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/1390/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", SHOW MAX HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/1391/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", SINEMA 1001 HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/1392/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", SINEMA 1002 HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/1393/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", SİNEMA AİLE 2 HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/1394/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="3864" tvg-logo="http://epg.one/img/3864.png" tvg-rec="14", SİNEMA AİLE HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/1395/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", SİNEMA AKSİYON 2 HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/1396/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", SINEMA KOMEDI 2 HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/1397/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", SİNEMA KOMEDİ HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/1398/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="7233" tvg-logo="http://epg.one/img/7233.png" tvg-rec="14", SPORSMART HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/1399/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="star-tv-hd-tr" tvg-logo="https://iptvx.one/picons/star-tv-hd-tr.png" tvg-rec="14", Star TV HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/1400/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="teve2hd" tvg-logo="https://iptvx.one/picons/teve2hd.png" tvg-rec="14", Teve2 HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/1401/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="3967" tvg-logo="http://epg.one/img/3967.png" tvg-rec="14", TLC HD Tur
-#EXTGRP:Турция
-http://cdn.iptv11.com/1402/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="3907" tvg-logo="http://epg.one/img/3907.png" tvg-rec="14", TRT BELGESEL HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/1403/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="3896" tvg-logo="http://epg.one/img/3896.png" tvg-rec="14", TRT COCUK HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/1404/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="3974" tvg-logo="http://epg.one/img/3974.png" tvg-rec="14", TRT HABER HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/1405/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="3924" tvg-logo="http://epg.one/img/3924.png" tvg-rec="14", TRT Muzik HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/1406/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="6525" tvg-logo="http://epg.one/img/6525.png" tvg-rec="14", TRT SPOR HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/1407/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="2951" tvg-logo="http://epg.one/img/2951.png" tvg-rec="14", TRT Turk HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/1408/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="TRT.World.tr" tvg-logo="https://iptvx.one/picons/TRT.World.tr.png" tvg-rec="14", TRT WORLD HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/1409/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", TRT1 HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/1410/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", TV 100 HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/1411/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", TV 4 HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/1412/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", TV24 HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/1413/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="tv8-lt" tvg-logo="https://iptvx.one/picons/tv8-lt.png" tvg-rec="14", TV8 HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/1414/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="bein-sport-1" tvg-logo="https://iptvx.one/picons/bein-sport-1.png" tvg-rec="14", BeIN Sports 1 HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/1415/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="bein-sport-1" tvg-logo="https://iptvx.one/picons/bein-sport-1.png" tvg-rec="14", BeIN Sports 1 HD D1
-#EXTGRP:Турция
-http://cdn.iptv11.com/1415111/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="bein-sport-1" tvg-logo="https://iptvx.one/picons/bein-sport-1.png" tvg-rec="14", BeIN Sports 1 HD D2
-#EXTGRP:Турция
-http://cdn.iptv11.com/5035/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="bein-sport-2" tvg-logo="https://iptvx.one/picons/bein-sport-2.png" tvg-rec="14", BeIN Sports 2 HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/1416/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="bein-sport-3" tvg-logo="https://iptvx.one/picons/bein-sport-3.png" tvg-rec="14", BeIN Sports 3 HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/1417/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="bein-sport-4" tvg-logo="https://iptvx.one/picons/bein-sport-4.png" tvg-rec="14", Bein Sports 4 HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/1426/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="2618" tvg-logo="http://epg.one/img/2618.png" tvg-rec="14", Bein Sports Haber HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/1425/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", Bein Spotrs MAX 1 HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/1427/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", Bein Spotrs MAX 2 HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/1428/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="2614" tvg-logo="http://epg.one/img/2614.png" tvg-rec="14", TV8.5 HD TR
-#EXTGRP:Турция
-http://cdn.iptv11.com/1419/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="beyaz-tv-tr" tvg-logo="https://iptvx.one/picons/beyaz-tv-tr.png" tvg-rec="14", Beyaz TV HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/1421/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="3811" tvg-logo="http://epg.one/img/3811.png" tvg-rec="14", Bein Box Office 1 HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/1422/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="3812" tvg-logo="http://epg.one/img/3812.png" tvg-rec="14", Bein Box Office 2 HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/1423/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="3810" tvg-logo="http://epg.one/img/3810.png" tvg-rec="14", Bein Box Office 3 HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/1424/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", Discovery ID
-#EXTGRP:Турция
-http://cdn.iptv11.com/1429/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="3861" tvg-logo="http://epg.one/img/3861.png" tvg-rec="14", FOX Crime HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/1430/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="3863" tvg-logo="http://epg.one/img/3863.png" tvg-rec="14", FX HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/1431/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="3980" tvg-logo="http://epg.one/img/3980.png" tvg-rec="14", Global Haber HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/1432/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", Film Screen
-#EXTGRP:Турция
-http://cdn.iptv11.com/1434/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", GUNEYDOGU
-#EXTGRP:Турция
-http://cdn.iptv11.com/1435/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", Nat Geo Wild HD TR
-#EXTGRP:Турция
-http://cdn.iptv11.com/1436/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="2592" tvg-logo="http://epg.one/img/2592.png" tvg-rec="14", NR1 Turk HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/1437/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="5094" tvg-logo="http://epg.one/img/5094.png" tvg-rec="14", Power Turk HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/1438/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", SİNEMA AKSİYON HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/1439/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", Sinema Yerli
-#EXTGRP:Турция
-http://cdn.iptv11.com/1440/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", Sinema Yerli 2
-#EXTGRP:Турция
-http://cdn.iptv11.com/1441/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", National Geographic HD TR
-#EXTGRP:Турция
-http://cdn.iptv11.com/1442/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="2744" tvg-logo="http://epg.one/img/2744.png" tvg-rec="14", TRT 4K UHD
-#EXTGRP:Турция
-http://cdn.iptv11.com/1443/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="6527" tvg-logo="http://epg.one/img/6527.png" tvg-rec="14", Tivibuspor 1 HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/1444/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="6528" tvg-logo="http://epg.one/img/6528.png" tvg-rec="14", Tivibuspor 2 HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/1445/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="6529" tvg-logo="http://epg.one/img/6529.png" tvg-rec="14", Tivibuspor 3 HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/1446/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="trt-avaz" tvg-logo="https://iptvx.one/picons/trt-avaz.png" tvg-rec="14", TRT Avaz
-#EXTGRP:Турция
-http://cdn.iptv11.com/2429/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", ERi-TV
-#EXTGRP:Турция
-http://cdn.iptv11.com/2433/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="2615" tvg-logo="http://epg.one/img/2615.png" tvg-rec="14", 24 TV Canli Yayini
-#EXTGRP:Турция
-http://cdn.iptv11.com/2434/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="3939" tvg-logo="http://epg.one/img/3939.png" tvg-rec="14", TRT 2
-#EXTGRP:Турция
-http://cdn.iptv11.com/2826/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="3970" tvg-logo="http://epg.one/img/3970.png" tvg-rec="14", TRT Eba Ilkokul
-#EXTGRP:Турция
-http://cdn.iptv11.com/2827/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="3973" tvg-logo="http://epg.one/img/3973.png" tvg-rec="14", TRT Eba Ortaokul
-#EXTGRP:Турция
-http://cdn.iptv11.com/2828/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="3972" tvg-logo="http://epg.one/img/3972.png" tvg-rec="14", TRT Eba Lise
-#EXTGRP:Турция
-http://cdn.iptv11.com/2829/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="TRT.Arabi.tr" tvg-logo="https://iptvx.one/picons/TRT.Arabi.tr.png" tvg-rec="14", TRT Arabi
-#EXTGRP:Турция
-http://cdn.iptv11.com/2830/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", EkoTürk
-#EXTGRP:Турция
-http://cdn.iptv11.com/2831/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="Halk.TV.tr" tvg-logo="https://iptvx.one/picons/Halk.TV.tr.png" tvg-rec="14", Halk TV
-#EXTGRP:Турция
-http://cdn.iptv11.com/2832/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="a-haber-tr" tvg-logo="https://iptvx.one/picons/a-haber-tr.png" tvg-rec="14", A HABER HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/3899/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="a-news-tr" tvg-logo="https://iptvx.one/picons/a-news-tr.png" tvg-rec="14", A NEWS HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/3900/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="a-para-tr" tvg-logo="https://iptvx.one/picons/a-para-tr.png" tvg-rec="14", A PARA HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/3901/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", AGRO TV HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/3902/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", AKIT TV HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/3903/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", AKSU TV HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/3904/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", BABY TV TR
-#EXTGRP:Турция
-http://cdn.iptv11.com/3908/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", BENGUTURK
-#EXTGRP:Турция
-http://cdn.iptv11.com/3910/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", BRT 1 HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/3913/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", BRT 2 HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/3914/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", BRTV  HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/3916/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", MERCAN TV HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/3918/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="197540" tvg-logo="https://iptvx.one/picons/682.png?v1743759164" tvg-rec="14", Cartoonito
-#EXTGRP:Турция
-http://cdn.iptv11.com/3920/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", CAY TV HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/3921/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", CIFTCI TV HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/3924/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", CINE 1 HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/3925/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", DIYANET TV HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/3927/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", DocuScreen HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/3928/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", DOST HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/3929/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", EDESSA TV HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/3930/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="EdgeSport.il" tvg-logo="https://iptvx.one/picons/10473.png" tvg-rec="14", EDGE Sport
-#EXTGRP:Турция
-http://cdn.iptv11.com/3931/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", EKOTURK HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/3932/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", ES TV HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/3933/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", EURO D HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/3934/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", CNBC-E
-#EXTGRP:Турция
-http://cdn.iptv11.com/4273/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", EKOL TV HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/4274/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", GENC TV
-#EXTGRP:Турция
-http://cdn.iptv11.com/4275/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", GOZDE TV
-#EXTGRP:Турция
-http://cdn.iptv11.com/4276/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", GZT HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/4277/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", HT SPOR
-#EXTGRP:Турция
-http://cdn.iptv11.com/4278/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", KANAL 3 HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/4279/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", KIBRIS TV HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/4280/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", SZC
-#EXTGRP:Турция
-http://cdn.iptv11.com/4281/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", TEK RUMELI TV
-#EXTGRP:Турция
-http://cdn.iptv11.com/4282/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", SİNEMA 2
-#EXTGRP:Турция
-http://cdn.iptv11.com/4284/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", SİNEMA TV
-#EXTGRP:Турция
-http://cdn.iptv11.com/4285/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", TİVİBU SPOR HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/4286/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", TİVİBU TANITIM HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/4287/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", TRT 3-SPOR
-#EXTGRP:Турция
-http://cdn.iptv11.com/4288/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", TRT SPOR YILDIZ
-#EXTGRP:Турция
-http://cdn.iptv11.com/4289/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", VAV TV
-#EXTGRP:Турция
-http://cdn.iptv11.com/4290/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", D anadolu
-#EXTGRP:Турция
-http://cdn.iptv11.com/4291/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", EKİNTÜRK TV 
-#EXTGRP:Турция
-http://cdn.iptv11.com/4292/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", RUMELİ TV
-#EXTGRP:Турция
-http://cdn.iptv11.com/4293/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", SERHAT TV
-#EXTGRP:Турция
-http://cdn.iptv11.com/4294/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", TELE 1 HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/4295/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", TV 8 INT
-#EXTGRP:Турция
-http://cdn.iptv11.com/4296/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", DİZİ PREMIUM
-#EXTGRP:Турция
-http://cdn.iptv11.com/4297/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", FASHION TV TR
-#EXTGRP:Турция
-http://cdn.iptv11.com/4298/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="viasat-history" tvg-logo="https://iptvx.one/picons/viasat-history.png" tvg-rec="14", VIASAT HISTORY
-#EXTGRP:Турция
-http://cdn.iptv11.com/4299/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", KANAL 12
-#EXTGRP:Турция
-http://cdn.iptv11.com/4300/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", KANAL 15
-#EXTGRP:Турция
-http://cdn.iptv11.com/4301/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", KANAL 23
-#EXTGRP:Турция
-http://cdn.iptv11.com/4302/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", KANAL 26
-#EXTGRP:Турция
-http://cdn.iptv11.com/4303/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", KANAL 58
-#EXTGRP:Турция
-http://cdn.iptv11.com/4304/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", KANAL FIRAT
-#EXTGRP:Турция
-http://cdn.iptv11.com/4305/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", KANAL V
-#EXTGRP:Турция
-http://cdn.iptv11.com/4306/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", MALATYA VUSLAT TV
-#EXTGRP:Турция
-http://cdn.iptv11.com/4307/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", MK TV
-#EXTGRP:Турция
-http://cdn.iptv11.com/4308/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", SAT7TURK
-#EXTGRP:Турция
-http://cdn.iptv11.com/4309/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", SUN RTV
-#EXTGRP:Турция
-http://cdn.iptv11.com/4310/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", TEMPO TV
-#EXTGRP:Турция
-http://cdn.iptv11.com/4311/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", TRAKYA TURK
-#EXTGRP:Турция
-http://cdn.iptv11.com/4312/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", TV 41
-#EXTGRP:Турция
-http://cdn.iptv11.com/4313/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", TV A
-#EXTGRP:Турция
-http://cdn.iptv11.com/4314/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", Tivi6
-#EXTGRP:Турция
-http://cdn.iptv11.com/4315/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", íKRA  TV
-#EXTGRP:Турция
-http://cdn.iptv11.com/4316/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", ANADOLUM
-#EXTGRP:Турция
-http://cdn.iptv11.com/4317/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", FLASH HABER HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/4318/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", FM TV
-#EXTGRP:Турция
-http://cdn.iptv11.com/4319/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", GRT TV
-#EXTGRP:Турция
-http://cdn.iptv11.com/4320/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", GUNEYDOGU TV
-#EXTGRP:Турция
-http://cdn.iptv11.com/4321/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", HRT TV
-#EXTGRP:Турция
-http://cdn.iptv11.com/4322/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", K KARDELEN TV
-#EXTGRP:Турция
-http://cdn.iptv11.com/4323/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", KADIRGA TV
-#EXTGRP:Турция
-http://cdn.iptv11.com/4324/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", KANAL 7 AVRUPA HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/4325/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", KANAL URFA
-#EXTGRP:Турция
-http://cdn.iptv11.com/4326/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", KOZA TV
-#EXTGRP:Турция
-http://cdn.iptv11.com/4327/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", LALEGUL TV
-#EXTGRP:Турция
-http://cdn.iptv11.com/4328/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", LINE TV
-#EXTGRP:Турция
-http://cdn.iptv11.com/4329/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", MELTEM TV
-#EXTGRP:Турция
-http://cdn.iptv11.com/4330/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", REHBER TV
-#EXTGRP:Турция
-http://cdn.iptv11.com/4331/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", TH TURKHABER
-#EXTGRP:Турция
-http://cdn.iptv11.com/4332/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", ULUSAL 1 TV
-#EXTGRP:Турция
-http://cdn.iptv11.com/4333/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", ZAROK TV
-#EXTGRP:Турция
-http://cdn.iptv11.com/4334/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", DRT DENIZLI TV
-#EXTGRP:Турция
-http://cdn.iptv11.com/4335/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", KANAL 33
-#EXTGRP:Турция
-http://cdn.iptv11.com/4336/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", KANAL AVRUPA
-#EXTGRP:Турция
-http://cdn.iptv11.com/4337/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", KUDUS TV
-#EXTGRP:Турция
-http://cdn.iptv11.com/4338/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", LUYS TV
-#EXTGRP:Турция
-http://cdn.iptv11.com/4339/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", ON4 TV
-#EXTGRP:Турция
-http://cdn.iptv11.com/4340/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", TURKSAT TANITIM HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/4341/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", TV5
-#EXTGRP:Турция
-http://cdn.iptv11.com/4342/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", BIR TV
-#EXTGRP:Турция
-http://cdn.iptv11.com/4343/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", EGEMAX TV
-#EXTGRP:Турция
-http://cdn.iptv11.com/4344/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", KANAL 32
-#EXTGRP:Турция
-http://cdn.iptv11.com/4346/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", KON TV 
-#EXTGRP:Турция
-http://cdn.iptv11.com/4347/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", KOY TV
-#EXTGRP:Турция
-http://cdn.iptv11.com/4348/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", ORDU ALTAS TV
-#EXTGRP:Турция
-http://cdn.iptv11.com/4349/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", TGRT HABER HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/4350/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", TMB TV
-#EXTGRP:Турция
-http://cdn.iptv11.com/4351/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", TV 1
-#EXTGRP:Турция
-http://cdn.iptv11.com/4352/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", TV 52
-#EXTGRP:Турция
-http://cdn.iptv11.com/4353/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", TV DEN
-#EXTGRP:Турция
-http://cdn.iptv11.com/4354/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", TV KAYSERI
-#EXTGRP:Турция
-http://cdn.iptv11.com/4355/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", TV264
-#EXTGRP:Турция
-http://cdn.iptv11.com/4356/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", TV42
-#EXTGRP:Турция
-http://cdn.iptv11.com/4357/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", EUROSPORT 1 TR
-#EXTGRP:Турция
-http://cdn.iptv11.com/4358/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", EUROSPORT 2 TR
-#EXTGRP:Турция
-http://cdn.iptv11.com/4359/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="love-nature-4k" tvg-logo="https://iptvx.one/picons/6895.png?v1743764733" tvg-rec="14", LOVE NATURE
-#EXTGRP:Турция
-http://cdn.iptv11.com/4360/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", LİDER HABER HD
-#EXTGRP:Турция
-http://cdn.iptv11.com/4361/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", NBA TV TR
-#EXTGRP:Турция
-http://cdn.iptv11.com/4362/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", SPORSMART 2
-#EXTGRP:Турция
-http://cdn.iptv11.com/4363/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", T.A.Y TV
-#EXTGRP:Турция
-http://cdn.iptv11.com/4364/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", YENİ KOCAELİ TV
-#EXTGRP:Турция
-http://cdn.iptv11.com/4365/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", ÇOCUKSMART
-#EXTGRP:Турция
-http://cdn.iptv11.com/4366/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="fox-hd-tr" tvg-logo="https://iptvx.one/picons/fox-hd-tr.png" tvg-rec="14", Now TR
-#EXTGRP:Турция
-http://cdn.iptv11.com/4423/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", Yaban TV
-#EXTGRP:Турция
-http://cdn.iptv11.com/4438/video.m3u8?token=A037185DF0F8F
 
 4K
 
