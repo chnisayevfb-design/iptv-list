@@ -3,7 +3,128 @@
 
 https://bit.ly/4DdgdbX
 
+
+Azərbaycan 
+
+
+#EXTINF:0 tvg-id="2551" tvg-logo="http://epg.one/img/2635.png" tvg-rec="14", ARB TV
+#EXTGRP:Азербайджан
+http://cdn.iptv11.com/1448/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="2635" tvg-logo="http://epg.one/img/2551.png" tvg-rec="14", ARB 24
+#EXTGRP:Азербайджан
+http://cdn.iptv11.com/1207/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="2552" tvg-rec="14", ARB Gunes
+#EXTGRP:Азербайджан
+http://cdn.iptv11.com/444/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="2559" tvg-logo="http://epg.one/img/2559.png" tvg-rec="14", ATV AZ
+#EXTGRP:Азербайджан
+http://cdn.iptv11.com/1450/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="aztv" tvg-rec="14", AZ TV
+#EXTGRP:Азербайджан
+http://cdn.iptv11.com/1460/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="9128" tvg-rec="14", ATV Cinema
+#EXTGRP:Азербайджан
+http://cdn.iptv11.com/1462/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="9130" tvg-rec="14", ATV Vivace
+#EXTGRP:Азербайджан
+http://cdn.iptv11.com/14621/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="9144" tvg-rec="14", Baku tv
+#EXTGRP:Азербайджан
+http://cdn.iptv11.com/1456/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", AnewZ
+#EXTGRP:Азербайджан
+http://cdn.iptv11.com/14561/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="2158" tvg-logo="http://epg.one/img/2158.png" tvg-rec="14", CBC HD
+#EXTGRP:Азербайджан
+http://cdn.iptv11.com/1455/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="2158" tvg-logo="https://iptvx.one/picons/iptv2158.png" tvg-rec="14", CBC Sport
+#EXTGRP:Азербайджан
+http://cdn.iptv11.com/1464/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="2435" tvg-logo="http://epg.one/img/2435.png" tvg-rec="14", Dunya TV
+#EXTGRP:Азербайджан
+http://cdn.iptv11.com/429/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="2552" tvg-logo="http://epg.one/img/2552.png" tvg-rec="14", GUNAZ
+#EXTGRP:Азербайджан
+http://cdn.iptv11.com/439/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="ictimai-tv" tvg-logo="https://iptvx.one/picons/ictimai-tv.png" tvg-rec="14", Ictimai TV
+#EXTGRP:Азербайджан
+http://cdn.iptv11.com/1453/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="idman" tvg-logo="https://iptvx.one/picons/idman.png" tvg-rec="14", Idman AZ
+#EXTGRP:Азербайджан
+http://cdn.iptv11.com/443/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", Kepez TV
+#EXTGRP:Азербайджан
+http://cdn.iptv11.com/1457/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", Konul
+#EXTGRP:Азербайджан
+http://cdn.iptv11.com/1465/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", Live TV AZ
+#EXTGRP:Азербайджан
+http://cdn.iptv11.com/1451/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="medeniyyet" tvg-logo="http://epg.one/img/2557.png" tvg-rec="14", Medeniyyet TV
+#EXTGRP:Азербайджан
+http://cdn.iptv11.com/1454/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", MTV AZ
+#EXTGRP:Азербайджан
+http://cdn.iptv11.com/1463/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", EL TV
+#EXTGRP:Азербайджан
+http://cdn.iptv11.com/14632/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", Star TV AZ
+#EXTGRP:Азербайджан
+http://cdn.iptv11.com/14633/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", TMB Azerbaycan
+#EXTGRP:Азербайджан
+http://cdn.iptv11.com/14634/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", AZStar TV HD
+#EXTGRP:Азербайджан
+http://cdn.iptv11.com/14631/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", Topaz 2
+#EXTGRP:Азербайджан
+http://cdn.iptv11.com/1452/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="2553" tvg-logo="http://epg.one/img/2553.png" tvg-rec="14", Space TV
+#EXTGRP:Азербайджан
+http://cdn.iptv11.com/1461/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="xezer" tvg-logo="https://iptvx.one/picons/xezer.png" tvg-rec="14", Xezer
+#EXTGRP:Азербайджан
+http://cdn.iptv11.com/1459/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-logo="https://iptvx.one/picons/7107.png" tvg-rec="14", Real TV
+#EXTGRP:Азербайджан
+http://cdn.iptv11.com/441/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="11945" tvg-rec="14", APA AZ
+#EXTGRP:Азербайджан
+http://cdn.iptv11.com/442/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="9136" tvg-rec="14", KATV1
+#EXTGRP:Азербайджан
+http://cdn.iptv11.com/1458/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", Kanal S AZ
+#EXTGRP:Азербайджан
+http://cdn.iptv11.com/1204/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", Naxcivan AZ
+#EXTGRP:Азербайджан
+http://cdn.iptv11.com/1205/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", Ayaz TV AZ
+#EXTGRP:Азербайджан
+http://cdn.iptv11.com/1206/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="11429" tvg-rec="14", Sport TV AZ
+#EXTGRP:Азербайджан
+http://cdn.iptv11.com/775/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", Sport TV 2 AZ
+#EXTGRP:Азербайджан
+http://cdn.iptv11.com/287/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", AZERBAIJAN MUSIC
+#EXTGRP:Азербайджан
+http://cdn.iptv11.com/4679/video.m3u8?token=A037185DF0F8F
+#EXTINF:0  tvg-rec="14", KONUL TV MUSIC
+#EXTGRP:Азербайджан
+http://cdn.iptv11.com/4680/video.m3u8?token=A037185DF0F8F
+#EXTINF:0 tvg-id="9131" tvg-rec="14", Show Plus
+#EXTGRP:Азербайджан
+http://cdn.iptv11.com/1208/video.m3u8?token=A037185DF0F8F
+
+
 Rusiya
+
 
 
 #EXTINF:0 tvg-id="pervy" tvg-logo="https://iptvx.one/picons/pervyj.png" tvg-rec="14", Первый канал
@@ -5042,126 +5163,8 @@ http://cdn.iptv11.com/4537/video.m3u8?token=A037185DF0F8F
 http://cdn.iptv11.com/4544/video.m3u8?token=A037185DF0F8F
 
 
-Azərbaycan 
-
-
-#EXTINF:0 tvg-id="2551" tvg-logo="http://epg.one/img/2635.png" tvg-rec="14", ARB TV
-#EXTGRP:AZ
-http://cdn.iptv11.com/1448/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="2635" tvg-logo="http://epg.one/img/2551.png" tvg-rec="14", ARB 24
-#EXTGRP:AZ
-http://cdn.iptv11.com/1207/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="2552" tvg-rec="14", ARB Gunes
-#EXTGRP:AZ
-http://cdn.iptv11.com/444/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="2559" tvg-logo="http://epg.one/img/2559.png" tvg-rec="14", ATV AZ
-#EXTGRP:AZ
-http://cdn.iptv11.com/1450/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="aztv" tvg-rec="14", AZ TV
-#EXTGRP:AZ
-http://cdn.iptv11.com/1460/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="9128" tvg-rec="14", ATV Cinema
-#EXTGRP:AZ
-http://cdn.iptv11.com/1462/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="9130" tvg-rec="14", ATV Vivace
-#EXTGRP:AZ
-http://cdn.iptv11.com/14621/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="9144" tvg-rec="14", Baku tv
-#EXTGRP:AZ
-http://cdn.iptv11.com/1456/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", AnewZ
-#EXTGRP:AZ
-http://cdn.iptv11.com/14561/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="2158" tvg-logo="http://epg.one/img/2158.png" tvg-rec="14", CBC HD
-#EXTGRP:AZ
-http://cdn.iptv11.com/1455/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="2158" tvg-logo="https://iptvx.one/picons/iptv2158.png" tvg-rec="14", CBC Sport
-#EXTGRP:AZ
-http://cdn.iptv11.com/1464/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="2435" tvg-logo="http://epg.one/img/2435.png" tvg-rec="14", Dunya TV
-#EXTGRP:AZ
-http://cdn.iptv11.com/429/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="2552" tvg-logo="http://epg.one/img/2552.png" tvg-rec="14", GUNAZ
-#EXTGRP:AZ
-http://cdn.iptv11.com/439/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="ictimai-tv" tvg-logo="https://iptvx.one/picons/ictimai-tv.png" tvg-rec="14", Ictimai TV
-#EXTGRP:AZ
-http://cdn.iptv11.com/1453/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="idman" tvg-logo="https://iptvx.one/picons/idman.png" tvg-rec="14", Idman AZ
-#EXTGRP:AZ
-http://cdn.iptv11.com/443/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", Kepez TV
-#EXTGRP:AZ
-http://cdn.iptv11.com/1457/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", Konul
-#EXTGRP:AZ
-http://cdn.iptv11.com/1465/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", Live TV AZ
-#EXTGRP:AZ
-http://cdn.iptv11.com/1451/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="medeniyyet" tvg-logo="http://epg.one/img/2557.png" tvg-rec="14", Medeniyyet TV
-#EXTGRP:AZ
-http://cdn.iptv11.com/1454/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", MTV AZ
-#EXTGRP:AZ
-http://cdn.iptv11.com/1463/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", EL TV
-#EXTGRP:AZ
-http://cdn.iptv11.com/14632/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", Star TV AZ
-#EXTGRP:AZ
-http://cdn.iptv11.com/14633/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", TMB Azerbaycan
-#EXTGRP:AZ
-http://cdn.iptv11.com/14634/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", AZStar TV HD
-#EXTGRP:AZ
-http://cdn.iptv11.com/14631/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", Topaz 2
-#EXTGRP:AZ
-http://cdn.iptv11.com/1452/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="2553" tvg-logo="http://epg.one/img/2553.png" tvg-rec="14", Space TV
-#EXTGRP:AZ
-http://cdn.iptv11.com/1461/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="xezer" tvg-logo="https://iptvx.one/picons/xezer.png" tvg-rec="14", Xezer
-#EXTGRP:AZ
-http://cdn.iptv11.com/1459/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-logo="https://iptvx.one/picons/7107.png" tvg-rec="14", Real TV
-#EXTGRP:AZ
-http://cdn.iptv11.com/441/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="11945" tvg-rec="14", APA AZ
-#EXTGRP:AZ
-http://cdn.iptv11.com/442/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="9136" tvg-rec="14", KATV1
-#EXTGRP:AZ
-http://cdn.iptv11.com/1458/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", Kanal S AZ
-#EXTGRP:AZ
-http://cdn.iptv11.com/1204/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", Naxcivan AZ
-#EXTGRP:AZ
-http://cdn.iptv11.com/1205/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", Ayaz TV AZ
-#EXTGRP:AZ
-http://cdn.iptv11.com/1206/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="11429" tvg-rec="14", Sport TV AZ
-#EXTGRP:AZ
-http://cdn.iptv11.com/775/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", Sport TV 2 AZ
-#EXTGRP:AZ
-http://cdn.iptv11.com/287/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", AZERBAIJAN MUSIC
-#EXTGRP:AZ
-http://cdn.iptv11.com/4679/video.m3u8?token=A037185DF0F8F
-#EXTINF:0  tvg-rec="14", KONUL TV MUSIC
-#EXTGRP:AZ
-http://cdn.iptv11.com/4680/video.m3u8?token=A037185DF0F8F
-#EXTINF:0 tvg-id="9131" tvg-rec="14", Show Plus
-#EXTGRP:AZ
-http://cdn.iptv11.com/1208/video.m3u8?token=A037185DF0F8F
-
-
 4K
+
 
 #EXTINF:0 tvg-id="fashion-one-4k" tvg-logo="https://iptvx.one/picons/fashion-one-4k.png" tvg-rec="14", Fashion One 4K
 #EXTGRP:4К
