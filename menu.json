@@ -1,0 +1,14 @@
+{
+  "type": "list",
+  "headline": "Mənim IPTV Siyahım",
+  "template": {
+    "type": "default",
+    "layout": "0,0,12,1"
+  },
+  "items": [
+    {
+      "title": "Sabunçu",
+      "action": "player:show:playlist:https://raw.githubusercontent.com/chnisayevfb-design/iptv-list/refs/heads/main/Sabun%C3%A7u"
+    }
+  ]
+}
